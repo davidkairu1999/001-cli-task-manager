@@ -10,7 +10,8 @@ This structured report can be copied into Google Docs and the résumé evidence 
 - Source: [davidkairu1999/001-cli-task-manager](https://github.com/davidkairu1999/001-cli-task-manager)
 - Portfolio: [Project 100 dashboard](https://davidkairu1999.github.io/#project100)
 - Curriculum: [Master index](https://github.com/davidkairu1999/project100-index)
-- Release status: local implementation verification passed; remote publication and synchronization are pending their release steps. **Completed is not claimed**.
+- Overall implementation and publication result: **PASS**.
+- Release status: **Implemented**; application publication, matching CI, live portfolio deployment and index synchronization are verified. **Completed is not claimed**.
 
 ## Problem and scope
 
@@ -28,7 +29,24 @@ Local checks on Python 3.12.2 passed **185 tests**: 40 CLI, 63 model, 41 service
 
 The [actual terminal demonstration](demo.txt) contains eight separate installed-command invocations using isolated synthetic tasks. It shows persistence, status and priority handling, edits, completion, deletion and non-reuse of a deleted ID. The [verification record](verification.md) documents scope and remaining coverage boundaries.
 
-Published commit, matching CI workflow, portfolio deployment and index references remain pending their sequential release checks. Local verification does not establish remote publication.
+The public implementation commit is [`c2b409e8007d6bc0fee3d5f36bb88018dab5aa68`](https://github.com/davidkairu1999/001-cli-task-manager/commit/c2b409e8007d6bc0fee3d5f36bb88018dab5aa68). Its matching [GitHub Actions workflow succeeded](https://github.com/davidkairu1999/001-cli-task-manager/actions/runs/46396244247), including the clean installed-wheel check. Linux CI used Python 3.12.16 and reproduced the 185 passing tests and 99.27% combined coverage. Repository ownership, public visibility, `main` and public README/source accessibility were verified. Review and pattern scanning of 21 staged files found no real credentials, private filesystem paths or real task data.
+
+The exact synthetic transcript was reproduced byte for byte using the final clean wheel installation and fresh data.
+
+## Portfolio and index publication
+
+| Target | Verified release evidence |
+| --- | --- |
+| Portfolio commit | [`f9427acda60582f5d7f16b81cae02cd59122ebda`](https://github.com/davidkairu1999/davidkairu1999.github.io/commit/f9427acda60582f5d7f16b81cae02cd59122ebda) |
+| Portfolio workflow | [Successful validation and deployment](https://github.com/davidkairu1999/davidkairu1999.github.io/actions/runs/46397141290) |
+| Live website | [Project 100 dashboard](https://davidkairu1999.github.io/#project100) |
+| Master-index commit | [`739fc2fc8e2774384525113bb5e77a598c076ef0`](https://github.com/davidkairu1999/project100-index/commit/739fc2fc8e2774384525113bb5e77a598c076ef0) |
+
+The portfolio passed installation, lint, TypeScript, 73 unit/component tests, production build and 20 end-to-end tests. All 20 browser tests also passed on the live HTTPS site in 6.7 seconds, with zero tested axe violations at 375, 768 and 1440 CSS pixels. Desktop and mobile checks verified the Implemented status, accurate test/coverage details, working source link and sanitized terminal demonstration image. No fake live-demo link was added.
+
+The remote index README matched the local update byte for byte. Within the catalog, the existing Project 001 row was updated; the other 99 records, the 100 IDs, titles and ordering were preserved. Portfolio progress is **1 Implemented, 99 Planned and 0/100 Completed**; the index also retains **0/100 Completed**.
+
+The permanent local workspace lifecycle was updated for explicitly authorized future missions while retaining existing account and workspace safeguards. The report contains no private instruction contents or private filesystem paths. Personal learning evidence remains separate from successful publication.
 
 ## Decisions worth discussing
 
@@ -53,11 +71,11 @@ The learner should record what they personally understood and changed after comp
 
 ## Draft résumé evidence
 
-Candidate wording for review after publication and the learner's personal walkthrough:
+Candidate wording for review after the learner's personal walkthrough:
 
-> Implemented a modular Python command-line task manager with validated JSON persistence, stable task IDs and atomic file replacement; verified behavior with 185 automated tests and 99.27% combined statement and branch coverage.
+> Implemented a modular Python command-line task manager with validated JSON persistence, stable task IDs and atomic file replacement; verified behavior with 185 automated tests, 99.27% combined statement and branch coverage, and GitHub Actions CI.
 
-The metrics describe the measured implementation. This draft does not claim scale, production usage, performance improvements, completed independent learning or personal mastery. Add the CI publication claim only after its matching run is verified.
+The metrics describe the measured implementation and verified CI run. This draft does not claim scale, production usage, performance improvements, completed independent learning or personal mastery.
 
 ## Next independent task
 

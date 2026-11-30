@@ -15,7 +15,7 @@ A small Python application for managing persistent tasks from the terminal. This
 - Write a complete JSON update to a same-directory temporary file before atomic replacement.
 - Run entirely on the Python standard library; development tools are separate dependencies.
 
-Priority-based listing is intentionally reserved for the independent learning exercise. Local implementation checks pass; publication and synchronization evidence is tracked in the [verification record](docs/verification.md). The release lifecycle uses **Implemented** after publication. Personal review and practice remain pending, so **Completed** is not claimed.
+Project status: **Implemented**. The public release and its matching [GitHub Actions run](https://github.com/davidkairu1999/001-cli-task-manager/actions/runs/46396244247) are verified. The [live portfolio](https://davidkairu1999.github.io/#project100) and [master index](https://github.com/davidkairu1999/project100-index) show Project 001 as Implemented; curriculum completion remains **0/100**. Priority-based listing is reserved for the independent learning exercise. Personal review and practice remain pending, so **Completed** is not claimed. See the [verification record](docs/verification.md) for measured results and synchronization evidence.
 
 ## Install
 
@@ -130,6 +130,8 @@ python -m pytest --cov=task_manager --cov-report=term-missing
 Development tools are pinned in `requirements-dev.txt`. Tests isolate data in temporary directories and cover validation, task operations, persistence, command behavior, invalid files and failed atomic writes. [Verification](docs/verification.md) records actual results rather than a target coverage claim.
 
 The recorded local release check on Python 3.12.2 passed **185 tests**, Ruff linting and Ruff formatting. Measured coverage was **99.27% combined statement and branch coverage**: 316/318 statements and 91/92 branches. Source distribution and wheel builds passed, and the wheel's installed console command and module entry point were exercised outside the source tree.
+
+GitHub Actions repeated the application checks successfully on Linux with Python 3.12.16, again passing 185 tests with 99.27% combined coverage. The separate portfolio deployment passed its quality workflow and all 20 browser tests against the live HTTPS site. Exact commits and workflow links are preserved in the verification record.
 
 GitHub Actions repeats formatting, linting and tests on Python 3.12. It also builds a wheel, installs it into a fresh environment, and exercises the console command from outside the source directory.
 

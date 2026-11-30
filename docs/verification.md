@@ -1,6 +1,6 @@
 # Verification record
 
-Local release verification was performed on 2026-11-30 with Python **3.12.2** in the project-local virtual environment. The results below are measured outcomes. Publication and downstream synchronization are recorded separately; successful local tests do not establish those results.
+Local release verification was performed on 2026-11-30 with Python **3.12.2** in the project-local virtual environment. The results below are measured outcomes. Publication and downstream synchronization are recorded separately because successful local tests alone do not establish those results.
 
 Development versions are pinned in `requirements-dev.txt`: Ruff 0.17.6, pytest 9.2.0, pytest-cov 7.1.0 and coverage.py 7.18.0.
 
@@ -37,7 +37,35 @@ The uncovered source consists of the two `__main__.py` lines, which run in separ
 
 ## Publication and synchronization
 
-Staged-file privacy review, published commit and matching GitHub Actions results, portfolio deployment and master-index synchronization are pending their respective release steps. Their actual references will be recorded after those steps run. No successful remote publication or deployment is inferred from the local results above.
+The implementation was published to the public repository [davidkairu1999/001-cli-task-manager](https://github.com/davidkairu1999/001-cli-task-manager), with owner `davidkairu1999` and default branch `main` verified through the GitHub API.
+
+| Release check | Observed result |
+| --- | --- |
+| Implementation commit | [`c2b409e8007d6bc0fee3d5f36bb88018dab5aa68`](https://github.com/davidkairu1999/001-cli-task-manager/commit/c2b409e8007d6bc0fee3d5f36bb88018dab5aa68) |
+| Matching CI | [Python quality and package verification — successful](https://github.com/davidkairu1999/001-cli-task-manager/actions/runs/46396244247) |
+| CI scope | All steps passed, including formatting, lint, tests, source/wheel build and clean installed-wheel checks |
+| CI runtime and tests | Linux with Python 3.12.16; **185 tests passed**, **99.27%** combined statement and branch coverage |
+| Public content | README and application source were accessible through the GitHub API |
+| Publication hygiene | 21 staged files received a privacy/secret-pattern scan and review; no private filesystem paths, real task data or real credentials were found |
+| Project status | **Implemented**; personal learning completion is not claimed |
+
+The recorded terminal transcript was reproduced byte for byte using the final clean wheel installation and fresh synthetic data.
+
+### Portfolio deployment
+
+The portfolio update is commit [`f9427acda60582f5d7f16b81cae02cd59122ebda`](https://github.com/davidkairu1999/davidkairu1999.github.io/commit/f9427acda60582f5d7f16b81cae02cd59122ebda). Its matching [GitHub Actions deployment succeeded](https://github.com/davidkairu1999/davidkairu1999.github.io/actions/runs/46397141290).
+
+The full portfolio workflow passed: `npm ci`, lint, TypeScript, **73 unit/component tests**, production build and **20 end-to-end tests**. The same 20 browser tests also passed against the [live HTTPS portfolio](https://davidkairu1999.github.io/#project100) in 6.7 seconds. Axe reported zero tested violations at 375, 768 and 1440 CSS pixels.
+
+Targeted desktop and mobile checks confirmed Project 001 displays **Implemented**, the actual 185-test/99.27%-coverage evidence, its working source repository link and the real sanitized terminal demonstration image. The demonstration image was fetched and verified. No live-demo URL is presented for the CLI. The dashboard retains **0/100 Completed**, with **1 Implemented** and **99 Planned**.
+
+### Master index synchronization
+
+The master-index update is commit [`739fc2fc8e2774384525113bb5e77a598c076ef0`](https://github.com/davidkairu1999/project100-index/commit/739fc2fc8e2774384525113bb5e77a598c076ef0). Its public remote README was retrieved and verified byte for byte against the local update. The existing 001 row now has Implemented status and the verified source link; the other 99 rows remain unchanged. All 100 IDs, titles and ordering are preserved, and Completed progress remains **0/100**.
+
+The local workspace lifecycle instructions were updated for future explicitly authorized Project 100 missions while preserving the existing safeguards. No private instruction contents or private filesystem paths are included in this repository.
+
+These references anchor the verified implementation and synchronization releases. Later documentation-only commits do not change the identity of those recorded releases.
 
 ## Evidence boundaries
 
