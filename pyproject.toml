@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools==84.2.1", "wheel==0.48.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "project100-task-manager"
+version = "1.0.0"
+description = "A small Python task CLI with validated JSON storage and stable IDs."
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [{name = "David Kairu"}]
+dependencies = []
+
+[project.scripts]
+task = "task_manager.cli:main"
+
+[project.urls]
+Repository = "https://github.com/davidkairu1999/001-cli-task-manager"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.coverage.run]
+branch = true
+source = ["task_manager"]
+relative_files = true
+
+[tool.coverage.report]
+show_missing = true
+precision = 2
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+extend-exclude = [".qa", ".cache"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP", "B"]

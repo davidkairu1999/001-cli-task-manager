@@ -1,0 +1,20 @@
+$ task add 'Study Python'
+Added task 1: Study Python [normal]
+$ task add 'Build Project 001' --priority high
+Added task 2: Build Project 001 [high]
+$ task complete 2
+Completed task 2: Build Project 001
+$ task edit 1 'Study Python and Git' --priority low
+Updated task 1: Study Python and Git [low]
+$ task list --status all
+ID  STATUS     PRIORITY  TITLE
+1   pending    low       Study Python and Git
+2   completed  high      Build Project 001
+$ task delete 2
+Deleted task 2: Build Project 001
+$ task add 'Write project notes'
+Added task 3: Write project notes [normal]
+$ task list --status all
+ID  STATUS     PRIORITY  TITLE
+1   pending    low       Study Python and Git
+3   pending    normal    Write project notes
